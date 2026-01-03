@@ -1,14 +1,17 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
 
 @theme {
     --font-sans: 'Figtree', sans-serif;
     --font-poppins: 'Poppins', sans-serif;
     --font-playfair: 'Playfair Display', serif;
+    --font-outfit: 'Outfit', sans-serif;
 
     --color-primary-pink: #E85C8B;
     --color-primary-pink-dark: #D4426F;
+    --color-pastel-pink: #FFD6E1;
     --color-bg-white: #FFFFFF;
     --color-bg-card: #FFF7F9;
     --color-text-main: #2E2E2E;
