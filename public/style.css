@@ -1,0 +1,10 @@
+body{font-family:Poppins;margin:0;background:#fff}
+.topbar{display:flex;gap:15px;align-items:center;padding:15px;background:#fff;border-bottom:1px solid #eee}
+.logo{font-weight:bold;font-size:20px}
+.nav a{margin-left:10px;text-decoration:none;color:#333}
+.banner{text-align:center;padding:60px;background:#4CAF50;color:white}
+.catalog{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px;padding:30px}
+.card img{width:100%;height:200px;object-fit:contain;background:#fff}
+.card{border:1px solid #eee;padding:10px}
+.category-bar span{margin:10px;cursor:pointer}
+.checkout,.auth{max-width:400px;margin:40px auto;display:flex;flex-direction:column;gap:10px}

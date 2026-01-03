@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Siti Nurhaliza",
+        "rating": 5,
+        "comment": "Sayurannya sangat segar, pengiriman cepat sampai di hari yang sama!",
+        "avatar": "🥬",
+        "date": "2025-05-20"
+    },
+    {
+        "id": 2,
+        "name": "Budi Santoso",
+        "rating": 4,
+        "comment": "Kualitas buah oke punya, tapi packing sayur daunnya kalau bisa lebih rapi lagi.",
+        "avatar": "🍊",
+        "date": "2025-05-18"
+    },
+    {
+        "id": 3,
+        "name": "Anisa Putri",
+        "rating": 5,
+        "comment": "Senang belanja di sini, harganya bersaing dengan pasar tradisional tapi kualitas supermarket.",
+        "avatar": "🛒",
+        "date": "2025-05-15"
+    }
+]

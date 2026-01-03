@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,600&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Figtree', sans-serif;
+    --font-poppins: 'Poppins', sans-serif;
+    --font-playfair: 'Playfair Display', serif;
+
+    --color-primary-pink: #E85C8B;
+    --color-primary-pink-dark: #D4426F;
+    --color-bg-white: #FFFFFF;
+    --color-bg-card: #FFF7F9;
+    --color-text-main: #2E2E2E;
+    --color-text-muted: #7A7A7A;
+    --color-text-price: #E85C8B;
+
+    --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.04);
+    --shadow-hover: 0 12px 30px rgba(232, 92, 139, 0.1);
+    --shadow-deep: 0 20px 40px -10px rgba(0, 0, 0, 0.08);
+}
+
+body {
+    font-family: var(--font-poppins);
+    background-color: var(--color-bg-white);
+    color: var(--color-text-main);
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+
+.animate-fadeIn {
+    animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Glassmorphism utility */
+.glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* Star Rating Styles */
+input[name="rating"]:checked+span {
+    filter: grayscale(0);
+    transform: scale(1.2);
+}
+
+label:hover span {
+    filter: grayscale(0);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #fdf2f8;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #fbcfe8;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #f9a8d4;
+}
